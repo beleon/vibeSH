@@ -7,7 +7,7 @@ requires-python = ">=3.12"
 license = "MIT"
 authors = [{ name = "Leon Becker" }]
 dependencies = [
-    "anthropic>=0.109.1",
-    "claude-agent-sdk>=0.2.97",
-    "openai>=2.41.1",
+    "anthropic>=2.15.0",
+    "claude-agent-sdk>=0.2.189",
+    "openai>=3.60.0",
 ]
